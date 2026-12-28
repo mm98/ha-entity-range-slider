@@ -9,10 +9,11 @@ import da from "./da.json";
 import de from "./de.json";
 import en from "./en.json";
 import es from "./es.json";
+import eu from "./eu.json";
 
 type Translation = typeof en;
 
-const TRANSLATIONS: Record<string, Translation> = { da, de, en, es };
+const TRANSLATIONS: Record<string, Translation> = { da, de, en, es, eu };
 
 // Every key of en.json, like "label.min" or "warning.bad_range".
 type Keys<T> = { [K in keyof T & string]: T[K] extends string ? K : `${K}.${Keys<T[K]>}` }[keyof T & string];

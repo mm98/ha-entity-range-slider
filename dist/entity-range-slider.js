@@ -1218,8 +1218,55 @@
     }
   };
 
+  // src/i18n/eu.json
+  var eu_default = {
+    card: {
+      description: "Bi helduleku dituen graduatzailea, zenbaki-, data- edo ordu-entitate baten beheko balioa eta beste baten goiko balioa ezartzen dituena."
+    },
+    label: {
+      entity_low: "Behe-balioaren entitatea",
+      entity_high: "Goi-balioaren entitatea",
+      min: "Graduatzailearen balio txikiena",
+      max: "Graduatzailearen balio handiena",
+      step: "Urratsa",
+      show: "Erakutsi beharreko balioak",
+      position: "Balioak non erakutsi",
+      full_width: "Zabalera osoko graduatzailea",
+      small: "Balioetarako testu txikia",
+      push: "Bultzatu beste heldulekua",
+      slider: "Graduatzailea"
+    },
+    helper: {
+      entity_low: "Behe-balioaren heldulekuak entitate hau ezartzen du.",
+      entity_high: "Goi-balioaren heldulekuak entitate hau ezartzen du.",
+      min: "Utzi hutsik lehenetsia erabiltzeko. Orduak 06:00 bezala, datak 2026-10-01 edo +7d bezala.",
+      max: "Utzi hutsik lehenetsia erabiltzeko. Orduak 22:00 bezala, datak 2026-12-31 edo +30d bezala.",
+      step: "Utzi hutsik lehenetsia erabiltzeko. Orduetarako, minututan, eta datetarako, egunetan.",
+      unit: "Zenbakietarako. Utzi hutsik entitatearen unitatea erabiltzeko.",
+      position: "Lehenespenez, zenbakiak graduatzailearen ondoan erakusten dira; datak eta orduak, azpian.",
+      full_width: "Graduatzaileak ondoko lekua ere erabiltzen du. Graduatzailearen ondoko balioak azpian jartzen dira.",
+      small: "Balioak testu txikiagoan erakusten ditu.",
+      push: "Desaktibatuta dagoenean, heldulekua beste heldulekura iristean gelditzen da."
+    },
+    show: {
+      both: "Bi balioak (lehenetsia)",
+      low: "Behe-balioa",
+      high: "Goi-balioa",
+      none: "Balio bat ere ez"
+    },
+    position: {
+      inline: "Graduatzailearen ondoan",
+      below: "Graduatzailearen azpian"
+    },
+    warning: {
+      bad_range: "Graduatzailearen balio txikienak balio handiena baino txikiagoa izan behar du.",
+      bad_limit: "Graduatzailearen balio txikiena edo handiena ez da baliozko data edo ordu bat.",
+      mixed_kinds: "Bi entitateek balio mota bera izan behar dute: zenbakiak, orduak, datak edo ordudun datak."
+    }
+  };
+
   // src/i18n/index.ts
-  var TRANSLATIONS = { da: da_default, de: de_default, en: en_default, es: es_default };
+  var TRANSLATIONS = { da: da_default, de: de_default, en: en_default, es: es_default, eu: eu_default };
   var find = (translation, key) => {
     let found = translation;
     for (const part of key.split(".")) {
